@@ -1,10 +1,7 @@
-- 👋 Hi, I’m @nranderson58
-- 👀 I’m interested in coding stuff
-- 🌱 I’m currently learning Arduino/C++
-- 💞️ I’m looking to collaborate on nothing
+Hi! I'm Luna.
+I hold an associates degree in cyber security. Since graduating in 2023 a lot of life has happened. 
+Currently I am relearning C++ in a effort to rebuild what I started going to school for. I hope to regain my skills and develop pen testing, and ethical hacking tools, as well as fun and simple exploits just to see how things work. I aspire to be a pen tester myself, and I figure what better way to learn the ropes than building a tool kit I would actually want to use. Follow my progress here! 
 
 
-<!---
-nranderson58/nranderson58 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+
+<XOXO>
